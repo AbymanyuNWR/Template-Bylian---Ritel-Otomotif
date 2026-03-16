@@ -1,0 +1,16 @@
+{
+  "common": {
+    "search": "Search",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "home": "Home",
+    "cars": "Cars",
+    "branches": "Branches"
+  },
+  "hero": {
+    "title": "Explore the World with Comfort",
+    "subtitle": "Premium car rentals in your area.",
+    "cta": "Rent Now"
+  }
+}

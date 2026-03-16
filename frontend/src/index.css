@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.haptic-glow {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.haptic-glow:active {
+  transform: scale(0.96);
+  filter: brightness(1.2) drop-shadow(0 0 15px var(--primary));
+}
+
+.organic-transition {
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.house-glow {
+  text-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+}
+
+.depth-react {
+  transition: transform 0.1s ease-out, filter 0.3s ease-in-out;
+}
+
+.depth-react:hover {
+  transform: perspective(1000px) rotateX(2deg) rotateY(2deg) scale(1.02);
+  filter: drop-shadow(0 25px 50px var(--aura-glow));
+}
+
+.aura-react {
+  background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), var(--aura-glow) 0%, transparent 80%);
+}
+
+@keyframes scan {
+  0% { transform: translateY(-100%); opacity: 1; }
+  50% { opacity: 0.5; }
+  100% { transform: translateY(500%); opacity: 1; }
+}

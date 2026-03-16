@@ -1,0 +1,56 @@
+:root {
+  --obsidian-black: #000000;
+  --obsidian-surface: #0a0a0a;
+  --obsidian-surface-muted: #141414;
+  --electric-blue: #0080ff;
+  --electric-blue-glow: rgba(0, 128, 255, 0.4);
+}
+
+.dark {
+  background-color: var(--obsidian-black);
+  color: #f0f0f0;
+}
+
+.dark .bg-white {
+  background-color: var(--obsidian-surface) !important;
+}
+
+.dark .bg-gray-50 {
+  background-color: var(--obsidian-black) !important;
+}
+
+.dark .border-gray-100,
+.dark .border-gray-200,
+.dark .border-gray-800 {
+  border-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.dark .text-gray-900 {
+  color: #ffffff !important;
+}
+
+.dark .text-secondary {
+  color: #888888 !important;
+}
+
+/* Obsidian Accent Glows */
+.obsidian-glow {
+  box-shadow: 0 0 20px var(--electric-blue-glow);
+}
+
+.obsidian-card {
+  background: linear-gradient(145deg, #0a0a0a, #000000);
+  border: 1px solid rgba(0, 128, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.obsidian-card:hover {
+  border-color: var(--electric-blue);
+  box-shadow: 0 10px 40px -10px var(--electric-blue-glow);
+  transform: translateY(-5px);
+}
+
+.neural-grid {
+  background-image: radial-gradient(circle at 2px 2px, rgba(0, 128, 255, 0.05) 1px, transparent 0);
+  background-size: 32px 32px;
+}

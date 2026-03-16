@@ -1,0 +1,16 @@
+{
+  "common": {
+    "search": "Cari",
+    "login": "Masuk",
+    "register": "Daftar",
+    "logout": "Keluar",
+    "home": "Beranda",
+    "cars": "Mobil",
+    "branches": "Cabang"
+  },
+  "hero": {
+    "title": "Jelajahi Dunia dengan Kenyamanan",
+    "subtitle": "Penyewaan mobil premium di wilayah Anda.",
+    "cta": "Sewa Sekarang"
+  }
+}
